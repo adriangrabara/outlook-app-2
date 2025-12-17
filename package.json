@@ -1,0 +1,22 @@
+{
+  "name": "outlook-email-composer-ai",
+  "version": "1.0.0",
+  "description": "AI-powered email composer for Outlook",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 3000 -c-1",
+    "validate": "office-addin-manifest validate manifest.xml"
+  },
+  "keywords": [
+    "outlook",
+    "office-add-in",
+    "email",
+    "ai"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "office-addin-manifest": "^1.13.0"
+  }
+}
