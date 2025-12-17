@@ -13,9 +13,9 @@
   <DefaultLocale>en-US</DefaultLocale>
   <DisplayName DefaultValue="Email Composer AI"/>
   <Description DefaultValue="Transform your thoughts into perfectly crafted emails using AI"/>
-  <IconUrl DefaultValue="https://your-domain.com/assets/icon-64.png"/>
-  <HighResolutionIconUrl DefaultValue="https://your-domain.com/assets/icon-128.png"/>
-  <SupportUrl DefaultValue="https://your-domain.com/support"/>
+  <IconUrl DefaultValue="https://adriangrabara.github.io/outlook-app-2/assets/icon-64.png"/>
+  <HighResolutionIconUrl DefaultValue="https://adriangrabara.github.io/outlook-app-2/assets/icon-128.png"/>
+  <SupportUrl DefaultValue="https://adriangrabara.github.io/outlook-app-2/support"/>
 
   <!-- Permissions -->
   <Permissions>ReadWriteItem</Permissions>
@@ -30,7 +30,7 @@
   <FormSettings>
     <Form xsi:type="ItemRead">
       <DesktopSettings>
-        <SourceLocation DefaultValue="https://your-domain.com/index.html"/>
+        <SourceLocation DefaultValue="https://adriangrabara.github.io/outlook-app-2/index.html"/>
         <RequestedHeight>500</RequestedHeight>
       </DesktopSettings>
     </Form>
@@ -87,13 +87,13 @@
 
       <Resources>
         <bt:Images>
-          <bt:Image id="Icon.16x16" DefaultValue="https://your-domain.com/assets/icon-16.png"/>
-          <bt:Image id="Icon.32x32" DefaultValue="https://your-domain.com/assets/icon-32.png"/>
-          <bt:Image id="Icon.80x80" DefaultValue="https://your-domain.com/assets/icon-80.png"/>
+          <bt:Image id="Icon.16x16" DefaultValue="https://adriangrabara.github.io/outlook-app-2/assets/icon-16.png"/>
+          <bt:Image id="Icon.32x32" DefaultValue="https://adriangrabara.github.io/outlook-app-2/assets/icon-32.png"/>
+          <bt:Image id="Icon.80x80" DefaultValue="https://adriangrabara.github.io/outlook-app-2/assets/icon-80.png"/>
         </bt:Images>
         <bt:Urls>
-          <bt:Url id="Commands.Url" DefaultValue="https://your-domain.com/commands.html"/>
-          <bt:Url id="Taskpane.Url" DefaultValue="https://your-domain.com/index.html"/>
+          <bt:Url id="Commands.Url" DefaultValue="https://adriangrabara.github.io/outlook-app-2/commands.html"/>
+          <bt:Url id="Taskpane.Url" DefaultValue="https://adriangrabara.github.io/outlook-app-2/index.html"/>
         </bt:Urls>
         <bt:ShortStrings>
           <bt:String id="GroupLabel" DefaultValue="Email Composer AI"/>
